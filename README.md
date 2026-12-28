@@ -5,7 +5,7 @@ Repositorio del canal personal de finanzas, planilla y SAT.
 ## Qué hay aquí
 
 - `plan-semanal.md`: el plan de la semana con los guiones cortos (formato 3 pasos) y sus textos de publicación.
-- `videos/`: una carpeta por cada video corto. Cada una tiene `guion.md` y las carpetas `portada/`, `audio/` y `final/`.
+- `videos/`: una carpeta por cada video corto. Cada una tiene `guion.md` y las carpetas `portada/` y `final/`. Los audios no van en el repo: los manda Helaman por chat.
 - `youtube-largo/`: guion largo para YouTube (formato explicativo de 6 a 8 minutos) con su carpeta de material.
 - `portadas/`: los 7 estilos de portada 1080x1350 y las láminas de muestra.
 
